@@ -1,0 +1,5 @@
+name: "avatar-muse-pelucia"
+title: "Avatar MUSE (Pelúcia 3D Realista)"
+description: "Gera avatares no estilo MUSE de pelúcia 3D realista a partir de uma foto de referência, com roupa, acessórios e expressão escolhidos pelo usuário."
+category: "Design"
+include_in_prompt: true
